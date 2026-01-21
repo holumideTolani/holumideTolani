@@ -210,17 +210,17 @@ ul li a:hover{
 }
 .feature-ft .icon-circle-ft img{
     color: white;
-    
 }
 .last-image-cat img{
     width: 300px;
     border-radius: 5px;
 }
 .image-cat{
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    /* text-align: center;
     align-items: center;
-    justify-content: center;
+    justify-content: center; */
     gap: 10px;
 }
 .image-cat img{
@@ -240,6 +240,9 @@ ul li a:hover{
 }
 .image-cat span{
     color: white;
+    text-align: center;
+    display: flex;
+    /* align-items: center; */
 }
 
 .mid-cat h3{
@@ -359,10 +362,13 @@ footer p{
 @media (max-width: 768px) {
 
   /* NAV */
+
+
   .container-nav {
     flex-direction: column;
     gap: 15px;
     padding: 15px;
+    position: relative;
   }
 
   ul {
@@ -440,7 +446,7 @@ footer p{
     flex-direction: column;
     margin: 0 20px;
     text-align: center;
-  }
+  } 
 
   .section-last-div img {
     width: 100%;
@@ -453,4 +459,8 @@ footer p{
     font-size: 14px;
     padding: 10px;
   }
+}
+.form-row{
+   margin: 5    px 0;
+   
 }
